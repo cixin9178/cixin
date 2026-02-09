@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>辞炘公益端验证 | 马年大吉 极速网络</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background: linear-gradient(180deg, #8b0000 0%, #4a0000 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+        .container {
+            max-width: 420px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            font-size: 18px;
+        }
+        .header .refresh {
+            cursor: pointer;
+        }
+        .card {
+            background: rgba(139, 0, 0, 0.8);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+        .banner {
+            background: linear-gradient(90deg, #ff6600, #ffcc00);
+            color: #000;
+            text-align: center;
+            padding: 10px;
+            border-radius: 25px;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #ffd700;
+            margin: 0 auto 20px;
+            overflow: hidden;
+            background: #fff;
+        }
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .title {
+            text-align: center;
+            font-size: 28px;
+            color: #ffb400;
+            margin-bottom: 15px;
+            text-shadow: 0 0 8px #ff6600;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 16px;
+            color: #ffd700;
+            margin-bottom: 25px;
+            border: 1px solid #ffb400;
+            border-radius: 20px;
+            padding: 8px;
+            display: inline-block;
+            width: 100%;
+        }
+        .stats-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .stat-item {
+            background: rgba(139, 0, 0, 0.6);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+        .stat-icon {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+        .stat-label {
+            font-size: 14px;
+            color: #ffd700;
+            margin-bottom: 5px;
+        }
+        .stat-value {
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .status-tag {
+            display: inline-block;
+            background: #00cc00;
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 14px;
+            float: right;
+        }
+        .location {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .desc {
+            color: #ffd700;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        .latency-bar {
+            height: 8px;
+            background: #444;
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+        .latency-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #00ff00, #ffff00);
+            width: 20%;
+        }
+        .latency-scale {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: #ffd700;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            cursor: pointer;
+            border: none;
+        }
+        .btn-primary {
+            background: #ff0000;
+            color: #fff;
+        }
+        .btn-secondary {
+            background: #b35000;
+            color: #ffd700;
+        }
+        .info-item {
+            margin: 12px 0;
+        }
+        .info-label {
+            color: #ffd700;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        .info-value {
+            font-size: 20px;
+            padding: 8px;
+            background: rgba(139, 0, 0, 0.6);
+            border-radius: 6px;
+        }
+        .footer-text {
+            text-align: center;
+            color: #ffd700;
+            font-size: 16px;
+            margin: 20px 0;
+        }
+        .footer-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .footer-btn {
+            background: rgba(139, 0, 0, 0.6);
+            border: 1px solid #ffd700;
+            border-radius: 20px;
+            padding: 8px 16px;
+            color: #ffd700;
+        }
+        .copyright {
+            text-align: center;
+            color: #ff6666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <span>✅ 辞炘公益端验证 | 马年大吉 极速网络</span>
+            <span class="refresh">🔄</span>
+        </div>
+
+        <div class="card">
+            <div class="banner">
+                🐴 马年大吉 · 新年快乐 🎉
+            </div>
+            <div class="avatar">
+                <!-- 这里替换成你的头像图片地址 -->
+                <img src="https://ftp.mioz.cn/test/2026/02/03/1770131349.JPG" alt="头像">
+            </div>
+            <div class="title">辞炘公益端验证成功</div>
+            <div class="subtitle">马年行大运 · 安全稳定运行</div>
+
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-label">连接状态</div>
+                    <div class="stat-value">在线</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-label">实时延迟</div>
+                    <div class="stat-value">20 <span style="font-size:14px">ms</span></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">⏱️</div>
+                    <div class="stat-label">运行时间</div>
+                    <div class="stat-value">00:13</div>
+                </div>
+            </div>
+
+            <div style="margin-top:20px;">
+                <span style="font-size:18px; color:#ffd700;">🐉 当前连接状态</span>
+                <span class="status-tag">● 极佳</span>
+                <div class="location">🇨🇳 湖北十堰 · CN2 GIA</div>
+                <div class="desc">新年专线 · 低延迟优化</div>
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <span style="color:#ffd700; font-size:16px;">网络延迟</span>
+                    <span style="font-size:24px; font-weight:bold;">20ms</span>
+                </div>
+                <div class="latency-bar">
+                    <div class="latency-fill"></div>
+                </div>
+                <div class="latency-scale">
+                    <span>0ms</span>
+                    <span>50ms</span>
+                    <span>100ms+</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-label">当前延迟</div>
+                    <div class="stat-value">16 <span style="font-size:14px">ms</span></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">在线人数</div>
+                    <div class="stat-value" style="color:#00ff00;">3450 <span style="font-size:14px; color:#ff6666;">人</span></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">服务器负载</div>
+                    <div class="stat-value" style="color:#00ff00;">5 <span style="font-size:14px">%</span></div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary">🎯 一键刷新</button>
+            <button class="btn btn-secondary">🐉 切换线路</button>
+
+            <div style="margin-top:20px;">
+                <div style="font-size:18px; color:#ffd700; margin-bottom:15px;">🎁 连接信息</div>
+                <div class="info-item">
+                    <div class="info-label">协议类型</div>
+                    <div class="info-value">Trojan-Go</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">加密方式</div>
+                    <div class="info-value" style="background:#b35000; color:#fff;">AES-256-GCM</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">更新时间</div>
+                    <div class="info-value">15:12:43</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">连接端口</div>
+                    <div class="info-value">2024</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <button class="btn btn-primary">🎯 一键刷新</button>
+            <button class="btn btn-secondary">🐉 切换线路</button>
+
+            <div style="margin-top:20px;">
+                <div style="font-size:18px; color:#ffd700; margin-bottom:15px;">🎁 连接信息</div>
+                <div class="info-item">
+                    <div class="info-label">协议类型</div>
+                    <div class="info-value">Trojan-Go</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">加密方式</div>
+                    <div class="info-value" style="background:#b35000; color:#fff;">AES-256-GCM</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">更新时间</div>
+                    <div class="info-value">15:12:47</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">连接端口</div>
+                    <div class="info-value">2024</div>
+                </div>
+            </div>
+
+            <div class="footer-text">
+                马年大吉 · 网速飞升 · 万事如意<br>
+                官方频道与支持
+            </div>
+            <div class="footer-buttons">
+                <div class="footer-btn">@CXDKNP</div>
+                <div class="footer-btn">BY-辞炘</div>
+            </div>
+            <div class="copyright">
+                © 2025 辞炘量子网络 · 马年特别版 🎉
+            </div>
+        </div>
+
+        <div style="text-align:center; color:#00ff00; font-size:12px; margin-top:10px;">
+        </div>
+    </div>
+</body>
+  </html>
